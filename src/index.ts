@@ -35,7 +35,7 @@ try {
   throw new McpError(ErrorCode.InvalidParams, 'EVENTCATALOG_URL is not a valid URL');
 }
 
-await checkLicense('@eventcatalog/eventcatalog-scale', process.env.EVENTCATALOG_SCALE_LICENSE_KEY);
+// await checkLicense('@eventcatalog/eventcatalog-scale', process.env.EVENTCATALOG_SCALE_LICENSE_KEY);
 
 registerTools(server);
 registerResources(server);
